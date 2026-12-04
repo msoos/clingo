@@ -703,10 +703,10 @@ TEST_CASE("grounder_text") {
             REQUIRE(buf.view() == "{ p(1) }.\n"
                                   "{ p(2) }.\n"
                                   "{ p(3) }.\n"
-                                  " :~ p(1). [1,p].\n"
-                                  " :~ p(2). [2,p].\n"
-                                  " :~ p(3). [3,p].\n"
-                                  " :~ . [0].\n"
+                                  " :~ p(1). [1,p]\n"
+                                  " :~ p(2). [2,p]\n"
+                                  " :~ p(3). [3,p]\n"
+                                  " :~ . [0]\n"
                                   "#show.\n");
         }
         SECTION("heuristic") {

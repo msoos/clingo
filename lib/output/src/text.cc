@@ -259,7 +259,7 @@ class OutputText : public OutputStm, OutputTheory {
             for (auto const &term : terms) {
                 out << "," << term;
             }
-            out << "].\n";
+            out << "]\n";
         };
         if (!body_.delayed()) {
             *out_ << " :~ ";
